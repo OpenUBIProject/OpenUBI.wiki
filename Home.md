@@ -16,22 +16,22 @@ This site will not discuss if Universal Basic Income (UBI) is the best solution 
 2. Digital Currency Issuance
 3. Digital Currency Wallets
 4. Human Community Interfaces:
-    * Phone Based
-    * App Based
+    * Verbal
+    * Phone App Based
     * Web Page Based
 5. Automated Community Interfaces:
     * ChatBot Technology
     * Blockchain / Distributed Ledger Technology
     * Artificial Intelligence (AI) Technology
 6. Leveraged Opportunities Beyond UBI:
-    * Funding Transparency Reporting
+    * Project Resource Transparency Reporting
     * Elections (Voting and Policy)
     * Purpose Based Digital Currency
     * Population Demographics / Tracking
     * Automated Taxation 
     * Immigration and Naturalization
     * Collaborative Democracy and Decentralized Autonomous Organizations 
-7. Best Practices RoadMap
+7. Best Practices Road Map
     * The First Step
     * The Last Step
     * Everything In Between
