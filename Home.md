@@ -10,7 +10,7 @@ This site will not discuss if Universal Basic Income (UBI) is the best solution 
         * Passports / ID Cards
         * Biometric authentication
     * Virtual Tokens:
-        * Passwords / PINs
+        * FOBs / Passwords / PINs
         * International Mobile Subscriber Identity ([IMSI](https://fastsms.co.uk/glossary/sim-card))
         * Trusted Mobile Phone Apps
 2. Digital Currency Issuance
