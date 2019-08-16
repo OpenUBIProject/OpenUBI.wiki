@@ -40,8 +40,7 @@ This site will not discuss if Universal Basic Income (UBI) is the best solution 
 
 ### Areas Out of Scope
 * UBI Explanation and Justification
+* How to Fund UBI
 * Government: Types, Organization and Structure
-* Desktop Applications
-* Desktop Notifications
-* Desktop Authentication
+* Desktop: Applications, Notifications, Authentication
 
