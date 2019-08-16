@@ -24,10 +24,12 @@ This site will not discuss if Universal Basic Income (UBI) is the best solution 
     * Blockchain / Distributed Ledger Technology
     * Artificial Intelligence (AI) Technology
 6. Leveraged Opportunities Beyond UBI:
+    * Funding Transparency Reporting
     * Elections (Voting and Policy)
     * Purpose Based Digital Currency
-    * Population Demographics
-    * Taxation, Immigration and Naturalization
+    * Population Demographics / Tracking
+    * Automated Taxation 
+    * Immigration and Naturalization
     * Collaborative Democracy and Decentralized Autonomous Organizations 
 7. Best Practices RoadMap
     * The First Step
