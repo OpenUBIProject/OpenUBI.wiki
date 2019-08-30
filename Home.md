@@ -9,36 +9,36 @@ This site will not discuss if Universal Basic Income (UBI) is the best solution 
 
 ### Areas In Scope:
 1. Identity Management:
-    * Trusted Authorities
-    * Physical Tokens:
-        * Passports / ID Cards
-        * Biometric authentication
-    * Virtual Tokens:
-        * FOBs / Passwords / PINs
-        * International Mobile Subscriber Identity ([IMSI](https://fastsms.co.uk/glossary/sim-card))
-        * Trusted Mobile Phone Apps
+    1. Trusted Authorities
+    2. Physical Tokens:
+        1. Passports / ID Cards
+        2. Biometric authentication
+    3. Virtual Tokens:
+        1. FOBs / Passwords / PINs
+        2. International Mobile Subscriber Identity ([IMSI](https://fastsms.co.uk/glossary/sim-card))
+        3. Trusted Mobile Phone Apps
 2. Digital Currency Issuance
 3. Digital Currency Wallets
 4. Human Community Interfaces:
-    * Verbal
-    * Phone App Based
-    * Web Page Based
+    1. Verbal
+    2. Phone App Based
+    3. Web Page Based
 5. Automated Community Interfaces:
-    * ChatBot Technology
-    * Blockchain / Distributed Ledger Technology
-    * Artificial Intelligence (AI) Technology
+    1. ChatBot Technology
+    2. Blockchain / Distributed Ledger Technology
+    3. Artificial Intelligence (AI) Technology
 6. Leveraged Opportunities Beyond UBI:
-    * Project Resource Transparency Reporting
-    * Elections (Voting and Policy)
-    * Purpose Based Digital Currency
-    * Population Demographics / Tracking
-    * Automated Taxation 
-    * Immigration and Naturalization
-    * Collaborative Democracy and Decentralized Autonomous Organizations 
+    1. Project Resource Transparency Reporting
+    2. Elections (Voting and Policy)
+    3. Purpose Based Digital Currency
+    4. Population Demographics / Tracking
+    5. Automated Taxation 
+    6. Immigration and Naturalization
+    7. Collaborative Democracy and Decentralized Autonomous Organizations 
 7. Best Practices Road Map
-    * The First Step
-    * The Last Step
-    * Everything In Between
+    1. The First Step
+    2. The Last Step
+    3. Everything In Between
 
 ### Areas Out of Scope
 * UBI Explanation and Justification
