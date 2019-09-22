@@ -9,6 +9,7 @@ This site will not discuss if Universal Basic Income (UBI) is the best solution 
 ### Project Communication
 * [Discord](https://discord.gg/n68wDna)
 * [Twitter](https://twitter.com/open_ubi)
+* http://openubiproject.org
 
 ### Areas In Scope:
 1. Identity Management:
