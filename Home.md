@@ -3,7 +3,7 @@
 ### Why we are here?
 This site will not discuss if Universal Basic Income (UBI) is the best solution for your country... Google that.  This site is intended for those already committed to implementing UBI and looking for information on how to move forward.  The site will allow intellectuals in the UBI space to collaborate, contribute and share best practices for UBI implementation, as a group to the world. If that sounds like you, welcome!
 
-### Draft Policy Briefs: 
+### Policy Briefs: 
 * [Implementing Nationwide Universal Basic Income](https://github.com/joezippy/OpenUBI/blob/master/Policy-Brief-UBI-Impl.pdf)
 
 ### Project Communication
