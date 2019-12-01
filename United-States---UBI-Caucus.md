@@ -1,3 +1,5 @@
+![logo](https://github.com/joezippy/OpenUBI/blob/master/project-images/open-ubi-project-logo-us.png?raw=true)
+
 ### Mission:
 We aim to be the discussion focal point for UBI implementation in the United States of America.
 
