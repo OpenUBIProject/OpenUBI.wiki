@@ -4,7 +4,7 @@
 We aim to be the discussion focal point for UBI implementation in the United States of America.
 
 ### Why we are here?
-To introduce legislation that can be passed by the House, Senate and signed into law by the President in the first quarter of 2021 that transparently funds and guarantees a Universal Basic Income (UBI) for the citizens of the United States of America at a rate which covers basic human needs in an effort to eliminate poverty, while building a robust national economy.
+To introduce legislation that can be passed by the House, Senate and signed into law by the President in the first quarter of 2021 that transparently funds and guarantees a Universal Basic Income (UBI) for the citizens of the United States of America, at a rate which covers basic human needs in an effort to eliminate poverty, while building a robust national economy.
 
 ### Caucus Events 
 * Meetup to Draft US, UBI Legislation (Coming Soon!) 
@@ -66,7 +66,7 @@ To introduce legislation that can be passed by the House, Senate and signed into
   * MISSOURI
   * MONTANA<br>
     * Senate: 
-      <a href="https://www.twitter.com/knolesmichael">Michael Knoles - Senate</a>
+      <a href="https://www.twitter.com/knolesmichael">Michael Knoles</a>
   * NEBRASKA
   * NEVADA<br>
     * House:
@@ -92,7 +92,7 @@ To introduce legislation that can be passed by the House, Senate and signed into
   * RHODE ISLAND
   * SOUTH CAROLINA<br>
     * Senate: 
-      <a href="http://www.wootonforsenate.com">Justin Wooton - Senate</a>
+      <a href="http://www.wootonforsenate.com">Justin Wooton</a>
   * SOUTH DAKOTA
   * TENNESSEE
   * TEXAS
