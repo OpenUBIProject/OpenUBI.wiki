@@ -10,7 +10,7 @@ To introduce legislation that can be passed by the House, Senate and signed into
 ### Caucus Communication
 * <a href="https://discord.gg/bwzcggQ">OpenUBI Project Discord</a> #policy_us
 * Slack
-* Email (Membership changes)
+* <a href="mailto:support@us.openubiproject.org">support@us.openubiproject.org</a> (Membership changes)
 
 ### Current Caucus Members 
 * Presidential:
