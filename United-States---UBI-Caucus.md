@@ -105,3 +105,6 @@ To introduce legislation that can be passed by the House, Senate and signed into
   * WEST VIRGINIA
   * WISCONSIN
   * WYOMING
+
+### Special Thanks
+This caucus simply would not exist if not for the hard work of <a href="https://www.blevinsforcongress.com/"> Ryan Blevins</a> and his run for Congress in 2020. A true champion for UBI, thank you. ![](https://i0.wp.com/givedirect.io/wp-content/uploads/2017/10/heart-1-e1507301788504.png?zoom=0.800000011920929&resize=15%2C15&ssl=1)
