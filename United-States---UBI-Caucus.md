@@ -2,7 +2,7 @@
 We aim to be the discussion focal point for UBI implementation in the United States of America.
 
 ### Why we are here?
-Mission: Introduce legislation that can be passed by the House, Senate and signed into law by the President in the first quarter of 2021 that transparently funds and guarantees a Universal Basic Income (UBI) for the citizens of the United States of America at a rate which covers basic human needs in an effort to eliminate poverty, while building a robust national economy.
+Objective: Introduce legislation that can be passed by the House, Senate and signed into law by the President in the first quarter of 2021 that transparently funds and guarantees a Universal Basic Income (UBI) for the citizens of the United States of America at a rate which covers basic human needs in an effort to eliminate poverty, while building a robust national economy.
 
 ### Caucus Events 
 * Meetup to Draft US, UBI Legislation (Coming Soon!) 
