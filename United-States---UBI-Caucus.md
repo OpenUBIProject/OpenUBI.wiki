@@ -1,10 +1,12 @@
 ![logo](https://github.com/joezippy/OpenUBI/blob/master/project-images/open-ubi-project-logo-us.png?raw=true)
 
-### Mission:
+### Site Mission:
 We aim to be the discussion focal point for UBI implementation in the United States of America.
 
-### Why we are here?
-To introduce legislation that can be passed by the House, Senate and signed into law by the President in the first quarter of 2021 that transparently funds and guarantees a Universal Basic Income (UBI) for the citizens of the United States of America, at a rate which covers basic human needs in an effort to eliminate poverty, while building a robust national economy.
+### Member Pledge:
+If elected, I pledge to introduce legislation that can be passed by the House, Senate and signed into law by the President in the first quarter of 2021 that transparently funds and guarantees a Universal Basic Income (UBI) for the citizens of the United States of America, at a rate which covers basic human needs in an effort to eliminate poverty, while building a robust national economy.
+
+_Note: This pledge was taken by all listed on this site. Thank you._
 
 ### Caucus Events 
 * [UBI Caucus Agenda](https://github.com/joezippy/OpenUBI/blob/master/policy_us/UBI%20Caucus%20Agenda.pdf) Draft US, UBI Legislation... Help wanted! 
