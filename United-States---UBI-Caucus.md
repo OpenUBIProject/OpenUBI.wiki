@@ -9,7 +9,7 @@ We aim to be the discussion focal point for UBI implementation in the United Sta
 * [UBI Caucus Agenda](https://github.com/joezippy/OpenUBI/blob/master/policy_us/UBI%20Caucus%20Agenda.pdf) Draft US, UBI Legislation... Help wanted! 
 
 #### Caucus Communication
-* <a href="https://discord.gg/bwzcggQ">OpenUBI Project Discord</a> #policy_us #candidates_us
+* <a href="https://discord.gg/bwzcggQ">OpenUBI Project Discord</a> (#policy_us #candidates_us)
 * <a href="mailto:support@us.openubiproject.org">support@us.openubiproject.org</a> (Membership changes)
 
 #### Current Caucus Members 
