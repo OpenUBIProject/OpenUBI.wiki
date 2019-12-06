@@ -10,7 +10,6 @@ We aim to be the discussion focal point for UBI implementation in the United Sta
 
 #### Caucus Communication
 * <a href="https://discord.gg/bwzcggQ">OpenUBI Project Discord</a> #policy_us
-* Slack
 * <a href="mailto:support@us.openubiproject.org">support@us.openubiproject.org</a> (Membership changes)
 
 #### Current Caucus Members 
