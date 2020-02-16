@@ -5,13 +5,14 @@ We aim to be the discussion focal point for UBI implementation in the United Sta
 
 <img src="https://github.com/joezippy/OpenUBI/raw/master//policy_us/Member-Pledge-Marked.png?raw=true" alt="logo">
 
-#### Current Caucus Members 
-* Members can be looked up by state on this site:
-  * <a href="http://vote.us.openubiproject.org/index.html"> Vote UBI Site! </a>
-
-#### Current Petitions 
-* Voter pledge:
-  * <a href="http://chng.it/4GtSPJYphh"> I Support UBI! </a>
+#### Current Caucus Actions 
+* Voter Petition:
+  * <a href="http://chng.it/4GtSPJYphh"> I Support UBI! </a> (Change.org)
+* Candidate Research
+  * <a href="http://support.us.openubiproject.org"> #SupportUBI Site! </a> (Member List)
+  * <a href="http://vote.us.openubiproject.org"> #VoteUBI Site! </a> (FEC Candidate Research)
+* Candidates Only
+   * <a href="https://bit.ly/2vFgUxh">Candidate Survey</a> make your positions known, as a FEC 2020 candidate.
 
 #### Caucus Communication
 * <a href="https://discord.gg/bwzcggQ">OpenUBI Project Discord</a> (#policy_us #candidates_us)
