@@ -9,13 +9,13 @@ This site will not discuss if Universal Basic Income (UBI) is the best solution 
 ### Policy Briefs: 
 * [Implementing Nationwide Universal Basic Income](https://github.com/joezippy/OpenUBI/blob/master/Policy-Brief-UBI-Impl.pdf)
 
+### Countries Moving Forward
+* [United States](http://us.openubiproject.org)
+
 ### Project Communication
 * [Discord](https://discord.gg/n68wDna)
 * [Twitter](https://twitter.com/open_ubi)
 * http://openubiproject.org
-
-### Countries Moving Forward
-* [United States](http://us.openubiproject.org)
 
 ### Areas In Scope:
 1. Identity Management:
