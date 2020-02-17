@@ -14,6 +14,9 @@ This site will not discuss if Universal Basic Income (UBI) is the best solution 
 * [Twitter](https://twitter.com/open_ubi)
 * http://openubiproject.org
 
+### Countries Moving Forward
+* [United States](http://us.openubiproject.org)
+
 ### Areas In Scope:
 1. Identity Management:
     1. Trusted Authorities
