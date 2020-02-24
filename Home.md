@@ -1,4 +1,4 @@
-![logo](https://github.com/joezippy/OpenUBI/blob/master/project-images/open-ubi-project-logo.png?raw=true)
+<img src="https://github.com/OpenUBIProject/design/blob/master/Open%20UBI/open-ubi-logo-2-coloured.png?raw=true" alt="logo" width="300"/>
 
 ### Mission:
 We aim to be the discussion focal point for UBI implementation globally.
